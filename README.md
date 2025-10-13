@@ -1,4 +1,4 @@
-# Real-Time Collaborative Code Editor
+# Rea - Real-Time Collaborative Code Editor
 
 ## Project Overview
 
@@ -92,3 +92,8 @@ The client emits events on code changes, and the server broadcasts these changes
 
 ### How would you scale this application?
 Use Redis Pub/Sub for handling high concurrency, and deploy using Kubernetes for better scalability.
+
+## Testing and Deployment
+
+- **Testing**: Use Jest or Mocha for unit tests.
+- **Deployment**: Containerize with Docker and deploy on platforms like Heroku, AWS, or DigitalOcean. GitHub Actions can automate CI/CD processes.
